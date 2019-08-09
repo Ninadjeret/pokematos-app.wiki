@@ -1,4 +1,15 @@
-# Bot endpoints
+# Authentification
+L'authentification du bot se fait par un bearer qui doit être passé en header "Authorization".Ce bearer est défini dans la configuration en tant que `BOT_TOKEN` (`config/app.php`)
+Si vous utilisez Axios, voici une démo de paramétrage
+```
+const api = axios.create({
+  baseURL: '127.0.0.1:800/api/bot',
+  timeout: 5000,
+  headers: {'Authorization': 'Bearer ' + 'MonTokenSecret'}
+});
+```
+
+# Endpoints
 ## GET /bot/guilds/{guild_id}/roles
 Renvoie la liste des roles d'une guild
 
