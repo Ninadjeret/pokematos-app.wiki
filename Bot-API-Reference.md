@@ -3,7 +3,7 @@ L'authentification du bot se fait par un bearer qui doit être passé en header 
 Si vous utilisez Axios, voici une démo de paramétrage
 ```
 const api = axios.create({
-  baseURL: '127.0.0.1:800/api/bot',
+  baseURL: '127.0.0.1:800/api',
   timeout: 5000,
   headers: {'Authorization': 'Bearer ' + 'MonTokenSecret'}
 });
